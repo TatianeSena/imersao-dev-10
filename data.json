@@ -1,0 +1,27 @@
+[
+  {
+    "nome": "Diabetes Mellitus",
+    "descricao": "Uma doença crônica na qual o corpo não produz insulina suficiente ou não consegue usar eficazmente a insulina que produz, resultando em altos níveis de açúcar no sangue. [7, 14]",
+    "ano": 1889,
+    "link": "https://www.diabetes.org.br/"
+  },
+  {
+    "nome": "Hipertensão Arterial",
+    "descricao": "Também conhecida como pressão alta, é uma condição em que a força do sangue contra as paredes das artérias é consistentemente muito alta. [3, 12] É um dos principais fatores de risco para doenças cardíacas e derrames. [18]",
+    "ano": 1896,
+    "link": "https://www.sbh.org.br/"
+  },
+  {
+    "nome": "Asma",
+    "descricao": "Uma doença crônica que afeta as vias aéreas dos pulmões, causando inflamação e estreitamento, o que dificulta a respiração. [1, 28]",
+    "ano": 1761,
+    "link": "https://www.asbai.org.br/secao.asp?s=81"
+  },
+  {
+    "nome": "Doença de Alzheimer",
+    "descricao": "Uma doença neurodegenerativa progressiva que destrói a memória e outras funções mentais importantes. [2, 21] Foi descrita pela primeira vez pelo psiquiatra alemão Alois Alzheimer em 1906. [5, 11]",
+    "ano": 1906,
+    "link": "https://abraz.org.br/"
+  }
+  
+]
